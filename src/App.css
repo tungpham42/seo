@@ -90,5 +90,4 @@ body {
   overflow-wrap: break-word;
   word-wrap: break-word;
   word-break: break-word; /* Một số trình duyệt hỗ trợ cái này */
-  hyphens: auto; /* Thêm dấu gạch nối cho đẹp (tùy chọn) */
 }
