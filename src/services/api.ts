@@ -20,7 +20,7 @@ export const fetchKeywordSuggestions = async (seedKeyword: string) => {
 
 // 2. Google PageSpeed Insights API
 // Get Key: https://developers.google.com/speed/docs/insights/v5/get-started
-const GOOGLE_API_KEY = process.env.REACT_APP_KEY || ""; // <--- REPLACE THIS
+const GOOGLE_API_KEY = process.env.REACT_APP_API_KEY;
 
 export const runPageSpeedAudit = async (
   url: string,
