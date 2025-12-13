@@ -203,6 +203,7 @@ const ContentAnalyzer: React.FC = () => {
                 rowKey="word"
                 pagination={false}
                 size="small"
+                className="safe-text"
               />
             </Card>
           </Col>
